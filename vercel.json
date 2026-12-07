@@ -46,7 +46,7 @@
   ],
   "headers": [
     {
-      "source": "/(quiz|briefing-perictus|briefing-website)(.*)",
+      "source": "/(quiz|briefing-perictus|briefing-website|briefing-site-profissional)(.*)",
       "headers": [
         {
           "key": "X-Robots-Tag",
